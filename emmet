@@ -1,0 +1,3 @@
+cd /Users/emmetzicherman/Desktop/tsx-stix-site
+git remote add origin https://github.com/emmetzicherman-cloud/tsx-stix.git
+git push -u origin main
